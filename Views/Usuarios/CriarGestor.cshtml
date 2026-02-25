@@ -1,0 +1,29 @@
+﻿@model MDD.Models.Gestor
+
+<h1>
+    <div class="card-body">
+        Criar Gestor
+    </div>
+</h1>
+
+<div class="card shadow p-4">
+
+    <form asp-action="CriarGestor" method="post">
+        <div>
+            <label asp-for="nome"></label>
+            <input asp-for="nome" class="form-control" />
+        </div>
+        <div>
+            <label asp-for="email"></label>
+            <input asp-for="email" class="form-control" />
+        </div>
+        <div>
+            <label asp-for="senha"></label>
+            <input asp-for="senha" class="form-control" />
+        </div>
+        <div>
+            <button asp-action="CriarGestor" type="submit" class="btn btn-primary">Criar</button>
+        </div>
+    </form>
+
+</div>

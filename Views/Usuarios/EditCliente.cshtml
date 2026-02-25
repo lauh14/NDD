@@ -1,0 +1,33 @@
+﻿@model MDD.Models.Cliente
+
+<h1>Editar Cliente</h1>
+
+<div class="card-body">
+    <form asp-action="EditarCliente" method="post">
+        <div>
+            <label asp-for="nome"></label>
+            <input asp-for="nome" class="form-control" />
+        </div>
+        <div>
+            <label asp-for="email"></label>
+            <input asp-for="email" class="form-control" />
+        </div>
+        <div>
+            <label asp-for="senha"></label>
+            <input asp-for="senha" class="form-control" />
+        </div>
+        <div>
+            <label asp-for="DataNascimento"></label>
+            <input asp-for="DataNascimento" class="form-control" />
+        </div>
+        <div>
+            <label asp-for="PlanoPagamento"></label>
+            <select asp-for="PlanoPagamento" class="form-control">
+                <option value="Mensal">Mensal</option>
+                <option value="Trimestral">Trimestral</option>
+                <option value="Anual">Anual</option>
+            </select>
+        </div>
+        <button type="submit" class="btn btn-primary" value="Editar Usuário">Editar</button>
+    </form>
+</div>

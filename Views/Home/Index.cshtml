@@ -1,0 +1,48 @@
+﻿@model (IEnumerable<MDD.Models.Cliente>clientes, IEnumerable<MDD.Models.Gestor> Gestores)
+
+    <h3>Lista de Clientes - NDD</h3>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Email</th>
+                <th>Plano de Pagamento</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var cliente in Model.clientes)
+            {
+                <tr>
+                    <td>@cliente.nome</td>
+                    <td>@cliente.email</td>
+                    <td>@cliente.PlanoPagamento</td>
+                    <td><a asp-action="EditarCliente" asp-route-id="@cliente.id" class="btn btn-sm btn-warning">Editar</a> </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <h3>Lista de Gestores - NDD</h3>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var gestor in Model.Gestores)
+            {
+                <tr>
+                    <td>@gestor.nome</td>
+                    <td>@gestor.email</td>
+                    <td>
+                        <a asp-action="EditarGestor" asp-route-id="@gestor.id" class="btn btn-sm btn-warning">Editar</a>
+                    </td>
+                </tr>
+            }
+
+        </tbody>
